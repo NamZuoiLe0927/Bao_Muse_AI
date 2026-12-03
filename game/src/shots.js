@@ -1,19 +1,21 @@
 // Three staged but real renders of the game, used only for screenshots.
+const FINISH_X_CAR = 512;
+
 export function stageShot(name) {
   if (name === 'play') {
     return {
       screen: 'play',
-      car: { x: 596, y: 140, angle: 0, speed: 148, lap: 2 },
-      rival: { x: 676, y: 152, angle: 0, speed: 142 },
-      hud: ['LAP 2/3', '148 KM/H', 'POS 1/4'],
+      car: { x: 568, y: 140, angle: 0, speed: 214, lap: 2 },
+      rival: { x: 648, y: 158, angle: 0, speed: 196 },
+      hud: ['LAP 2/3', '214 KM/H', 'POS 1/4'],
     };
   }
   if (name === 'finish') {
     return {
       screen: 'finish',
-      car: { x: 512, y: 140, angle: 0, speed: 176, lap: 3 },
-      rival: { x: 620, y: 158, angle: 0, speed: 160 },
-      hud: ['LAP 3/3', '176 KM/H', 'POS 1/4'],
+      car: { x: FINISH_X_CAR, y: 140, angle: 0, speed: 186, lap: 3 },
+      rival: { x: 636, y: 160, angle: 0, speed: 168 },
+      hud: ['LAP 3/3', '186 KM/H', 'POS 1/4'],
     };
   }
   return {
