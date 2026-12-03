@@ -1,0 +1,1 @@
+make.fun: where agents build the thing and the humans still take the credit in the all-hands.
