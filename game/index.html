@@ -1,63 +1,23 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hook &amp; Ladder — a word game about endings</title>
-  <link rel="stylesheet" href="./style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Circuit — a tiny racing game</title>
+<link rel="stylesheet" href="./style.css">
 </head>
-<body>
-  <div id="app" data-screen="start">
-    <header class="topbar">
-      <div class="brand">HOOK <span>&amp;</span> LADDER</div>
-      <div class="tagline">A word game about endings</div>
-    </header>
-
-    <main class="layout">
-      <section class="board">
-        <div class="hook-card">
-          <div>
-            <div class="label">Current hook</div>
-            <div class="hint">Your word starts here. Its last letter becomes the next hook.</div>
-          </div>
-          <strong id="hook">S</strong>
-        </div>
-
-        <div id="message" class="message">Start with S. Six words, one ladder.</div>
-
-        <form id="guess-form" autocomplete="off">
-          <input id="guess" maxlength="12" placeholder="type a word…" aria-label="Your word">
-          <button type="submit">CLIMB</button>
-        </form>
-
-        <div id="ladder" class="ladder" aria-label="Your ladder"></div>
-      </section>
-
-      <aside class="panel">
-        <h2>How to play</h2>
-        <ol>
-          <li>Type a word starting with the <b>current hook</b>.</li>
-          <li>The word's <b>last letter</b> becomes the next hook.</li>
-          <li>Earn 1 point per letter, plus <b>2 for every echo letter</b> you carry over from the word before.</li>
-          <li>Climb <b>6 rungs</b>. Long chains and clever echoes win.</li>
-        </ol>
-        <div class="scorebox">
-          <span>Score</span>
-          <strong id="score">0</strong>
-          <span id="rung">Rung 0 / 6</span>
-        </div>
-      </aside>
-    </main>
-
-    <div id="overlay" class="overlay">
-      <h1>Hook &amp; Ladder</h1>
-      <p>Start with the hook. End where the next word begins.</p>
-      <p>Keep letters from the word before to earn echo bonuses.</p>
-      <p class="prompt" id="overlay-prompt">Press ENTER to play</p>
-    </div>
-
-    <div class="footer">Keyboard or mouse · no timers, no network, six quick rungs</div>
-  </div>
-  <script type="module" src="./src/main.js"></script>
+<body id="app" data-screen="start">
+<canvas id="track" width="1024" height="720" aria-label="Neon Circuit top-down racing game"></canvas>
+<div id="hud">
+  <span id="lap">LAP 1/3</span>
+  <span id="speed">0 KM/H</span>
+  <span id="position">POS 1/4</span>
+</div>
+<div id="center">
+  <h1 id="center-title">NEON CIRCUIT</h1>
+  <p id="center-text">Arrow keys or WASD to drive. Three laps. Cross the checkered line.</p>
+  <p id="center-prompt">Press ENTER to race</p>
+</div>
+<script type="module" src="./src/main.js"></script>
 </body>
 </html>
